@@ -1,0 +1,185 @@
+body {
+    font-family: "Montserrat" sans-serif;
+}
+
+
+
+#title {
+    background-color: red;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+h1 {
+    font-family: "Montserrat," sans-serif;
+    font-weight: bolder;
+    font-size: 3.5rem;
+    line-height: 1.5;
+}
+
+h2 {
+    font-family: "montserrat", sans-serif;
+    font-weight: bolder;
+    font-size: 3rem;
+    line-height: 1.5;
+}
+
+h3 {
+    font-family: "montserrat", sans-serif;
+    font-weight: bolder;
+}
+
+p {
+    color: #8f8f8f;
+}
+
+.icon {
+    color: red;
+    padding-bottom: 1rem;
+}
+
+.icon:hover {
+    color: #ff46c8;
+}
+
+.container-fluid {
+    padding: 3% 15% 7%;
+}
+
+/* Navigation section */
+.navbar {
+    padding-bottom: 2.5rem;
+}
+
+
+
+.navbar-brand {
+    font-family: "Ubuntu";
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.nav-link {
+    font-size: 1.2rem;
+    font-family: "Montserrat-light";
+}
+
+.download-button {
+    margin: 5% 3% 5% 0;
+}
+
+/* Image section */
+.title-image {
+    width: 260px;
+    /* Scaled down so it fits nicely */
+    transform: rotate(25deg);
+    position: absolute;
+    right: 20%;
+}
+
+/* 
+features section */
+#features {
+    padding: 7% 15%;
+    background-color: #fff;
+    position: relative;
+    z-index: 1;
+}
+
+.feature-box {
+    text-align: center;
+    padding: 2%;
+
+}
+
+/* Testimonials section */
+#testimonials {
+
+    background-color: red;
+    text-align: center;
+    color: #fff;
+
+}
+
+.testimonial-image {
+    width: 10%;
+    border-radius: 50%;
+    margin: 20px;
+}
+
+.carousel-item {
+    padding: 7% 15%;
+}
+
+/* press section */
+#press {
+    background-color: red;
+    text-align: center;
+    padding-bottom: 5%;
+
+}
+
+.press-logo {
+    width: 15%;
+    margin: 20px 20px 50px;
+}
+
+/* Pricing section */
+#pricing {
+    padding: 100px;
+    text-align: center;
+}
+
+.pricing-column {
+    padding: 3% 2%;
+}
+
+
+
+
+
+/* Call to action section */
+
+#cta {
+    background-color: red;
+    padding: 15%;
+    text-align: center;
+    color: #fff;
+}
+
+.cta-text {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-size: 3.5rem;
+}
+
+/* footer section */
+#footer {
+   
+    text-align: center;
+    padding: 5%;
+}
+
+.foot{
+    margin: 20px 10px;
+}
+
+
+
+
+@media (max-width:1028px) {
+
+    #title {
+        text-align: center;
+    }
+
+    .title-image {
+        position: static;
+        transform: rotate(0);
+        max-width: 80%;
+        width: 280px;
+
+
+    }
+}
